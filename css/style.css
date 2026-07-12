@@ -89,6 +89,18 @@ table {
     margin: 0 auto;
 }
 
+.title {
+    color: #000;
+    font-family: Manrope;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.title_center {
+    text-align: center;
+}
+
 @media(max-width: 1199.98px) {
     [class*="container"] {
         padding: 0 15px;
@@ -381,6 +393,11 @@ table {
     background-color: #F85A47;
     margin-right: -188px;
     z-index: 2;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.hero__button:hover {
+    background-color: #F90;
 }
 
 .hero__slider {
@@ -524,4 +541,124 @@ table {
     }
 }
 
+/* #endregion */
+
+/* #region how it works */
+.how {}
+
+.how__container {}
+
+.how__body {
+    padding-top: 223px;
+}
+
+.how__title {
+    margin-bottom: 70px;
+}
+
+.how__items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 20px;
+    row-gap: 40px;
+    padding: 0 35px;
+    flex-wrap: wrap;
+}
+
+.how__items> :first-child {
+    position: relative;
+}
+
+.how__items> :first-child::before {
+    content: "";
+    position: absolute;
+    top: 16%;
+    right: 14%;
+    width: 210px;
+    height: 11px;
+    background: url("../pics/how/01-dekor.svg") 0 0 no-repeat;
+    transform: translate(100%, 0);
+}
+
+.how__items> :last-child {
+    position: relative;
+}
+
+.how__items> :last-child::before {
+    content: "";
+    position: absolute;
+    top: 16%;
+    left: 8%;
+    width: 210px;
+    height: 11px;
+    background: url("../pics/how/02-dekor.svg") 0 0 no-repeat;
+    transform: translate(-100%, 0);
+}
+
+.item-how {
+    width: 100%;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-how__icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+    box-shadow: 0 100px 80px 0 rgba(150, 114, 255, 0.07), 0 64.815px 46.852px 0 rgba(150, 114, 255, 0.05), 0 38.519px 25.481px 0 rgba(150, 114, 255, 0.04), 0 20px 13px 0 rgba(150, 114, 255, 0.04), 0 8.148px 6.519px 0 rgba(150, 114, 255, 0.03), 0 1.852px 3.148px 0 rgba(150, 114, 255, 0.02);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.item-how__icon_purple {
+    background-color: #9672FF;
+}
+
+.item-how__icon_blue {
+    background-color: #4DDFFD;
+
+}
+
+.item-how__icon_pink {
+    background-color: #F2B8EC;
+
+}
+
+.item-how__title {
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: normal;
+    margin-bottom: 15px;
+}
+
+.item-how__text {
+    color: #333;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+@media(max-width: 1199.98px) {
+    .how__items> :first-child::before,
+    .how__items> :last-child::before {
+        display: none;
+    }
+}
+
+@media(max-width: 767.98px) {
+    .how__items {
+        flex-direction: column;
+        padding: 0;
+    }
+}
 /* #endregion */
