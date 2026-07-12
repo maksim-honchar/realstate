@@ -9,6 +9,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/style.css">
     <title>Document</title>
 </head>
@@ -38,8 +39,58 @@
                 </div>
             </div>
         </header>
+        <main class="main">
+            <section class="hero">
+                <div class="hero__container">
+                    <div class="hero__social">
+                        <img src="pics/hero/social/01-facebook.svg" alt="Facebook">
+                        <img src="pics/hero/social/02-instagram_v3.svg" alt="Instagram">
+                        <img src="pics/hero/social/03-twitter.svg" alt="Twitter">
+                        <img src="pics/hero/social/04-linkedin.svg" alt="LinkedIn">
+                    </div>
+                    <div class="hero__body">
+                        <div class="hero__content">
+                            <div class="hero__titles">
+                                <p class="hero__caption">RESIDENTIAL & OFFICE SPACES</p>
+                                <h1 class="hero__title">Smart Living Style for Smart People</h1>
+                                <p class="hero__text">Much did had call new drew that kept. Limits expect wonder law
+                                    she. Now has you views woman noisy match money rooms.</p>
+                            </div>
+                            <form action="#" class="hero__form">
+                                <input id="hero-input" type="text" class="hero__input"
+                                    placeholder="Enter Zipcode to search properties">
+                                <button type="submit" class="hero__button">Search Now!</button>
+                            </form>
+                        </div>
+                        <div class="hero__slider swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide"><img src="pics/hero/01-Building.webp" alt="Building"></div>
+                                <div class="swiper-slide"><img src="pics/hero/02-Building.webp" alt="Building"></div>
+                                <div class="swiper-slide"><img src="pics/hero/03-Building.webp" alt="Building"></div>
+                            </div>
+                        </div>
+                        <div class="slider-arrows">
+                            <img src="pics/hero/arrow-left.svg" alt="Previous" class="slider-arrow-prev">
+                            <img src="pics/hero/arrow-right.svg" alt="Next" class="slider-arrow-next">
+                        </div>
+                    </div>
+                    <div class="hero__partners partners-hero">
+                        <p class="partners-hero__title">Our Amazing Partners</p>
+                        <div class="partners-hero__list">
+                            <div class="partners-hero__item"><img src="pics/hero/partners/01.svg" alt="Partner"></div>
+                            <div class="partners-hero__item"><img src="pics/hero/partners/02.svg" alt="Partner"></div>
+                            <div class="partners-hero__item"><img src="pics/hero/partners/03.svg" alt="Partner"></div>
+                            <div class="partners-hero__item"><img src="pics/hero/partners/04.svg" alt="Partner"></div>
+                            <div class="partners-hero__item"><img src="pics/hero/partners/05.svg" alt="Partner"></div>
+                            <div class="partners-hero__item"><img src="pics/hero/partners/06.svg" alt="Partner"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="js/script.js"></script>
 </body>
 
