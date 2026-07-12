@@ -45,3 +45,29 @@ const swiper = new Swiper('.swiper', {
         prevEl: '.slider-arrow-prev'
     }
 });
+
+// deals tabs
+const tabItems = document.querySelectorAll('.offers-deals__item');
+const tabPanels = document.querySelectorAll('.offers-deals__panel');
+
+if (tabItems.length && tabPanels.length) {
+    const activateTab = (targetTab) => {
+        tabItems.forEach(item => {
+            const isActive = item.dataset.tab === targetTab;
+            item.classList.toggle('offers-deals__item_active', isActive);
+            item.setAttribute('aria-selected', String(isActive));
+        });
+
+        tabPanels.forEach(panel => {
+            const isActive = panel.dataset.tabPanel === targetTab;
+            panel.classList.toggle('offers-deals__panel_active', isActive);
+            panel.hidden = !isActive;
+        });
+    };
+
+    tabItems.forEach(item => {
+        item.addEventListener('click', () => activateTab(item.dataset.tab));
+    });
+
+    activateTab(tabItems[0].dataset.tab);
+}

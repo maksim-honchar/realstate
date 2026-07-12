@@ -76,9 +76,6 @@ table {
 }
 
 .wrapper {
-    height: 2000px;
-    /* ПРИБРАТИ штучну висоту для скрола */
-
     overflow-x: hidden;
     overflow-y: visible;
 }
@@ -649,6 +646,7 @@ table {
 }
 
 @media(max-width: 1199.98px) {
+
     .how__items> :first-child::before,
     .how__items> :last-child::before {
         display: none;
@@ -656,9 +654,274 @@ table {
 }
 
 @media(max-width: 767.98px) {
+    .how__body {
+        padding-top: 100px;
+    }
+
     .how__items {
         flex-direction: column;
         padding: 0;
     }
 }
+
+/* #endregion */
+
+/* #region deals */
+.deals {}
+
+.deals__container {}
+
+.deals__title-body {
+    padding-top: 225px;
+}
+
+.body-title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.body-title__block {
+    width: 100%;
+    max-width: 470px;
+}
+
+.body-title__title {
+    margin-bottom: 15px;
+}
+
+.body-title__text {
+    color: #000;
+    font-family: Manrope;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 50px;
+}
+
+.body-title__button {
+    min-width: 200px;
+    min-height: 65px;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 100px 80px 0 rgba(248, 90, 71, 0.07), 0 64.815px 46.852px 0 rgba(248, 90, 71, 0.05), 0 38.519px 25.481px 0 rgba(248, 90, 71, 0.04), 0 20px 13px 0 rgba(248, 90, 71, 0.04), 0 8.148px 6.519px 0 rgba(248, 90, 71, 0.03), 0 1.852px 3.148px 0 rgba(248, 90, 71, 0.02);
+    background-color: #F85A47;
+    color: #FFF;
+    font-family: Manrope;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: normal;
+    align-self: flex-start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.body-title__button:hover {
+    background-color: #F90;
+}
+
+.deals__offers {}
+
+.offers-deals {}
+
+.offers-delas__menu {
+    display: flex;
+    column-gap: 50px;
+    row-gap: 24px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
+}
+
+.offers-deals__panel {
+    display: none;
+}
+
+.offers-deals__panel_active {
+    display: block;
+}
+
+/* .offers-deals__residential,
+.offers-deals__commercial,
+.offers-deals__agriculture,
+.offers-deals__industrial {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+} */
+
+.offers-deals__card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ofers-deals__pic {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.offers-deals__options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.offers-deals__option {
+    padding: 8px 12px;
+    border-radius: 999px;
+    background-color: #F2F2F2;
+    color: #2F2F2F;
+    font-family: Manrope;
+    font-size: 14px;
+}
+
+.offers-deals__item {
+    position: relative;
+    color: #000;
+    font-family: Manrope;
+    font-size: 19px;
+    line-height: normal;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.offers-deals__item::before {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #F85A47;
+    transform: scaleX(0);
+    transition: all 0.3s ease-in-out;
+}
+
+.offers-deals__item:hover::before,
+.offers-deals__item_active::before {
+    transform: scaleX(1);
+}
+
+.offers-deals__item:hover,
+.offers-deals__item_active {
+    color: #F85A47;
+}
+
+
+.offers-deals__item_active::before {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color: #F85A47;
+    transform: scaleX(1);
+    transition: all 0.3s ease-in-out;
+}
+
+.offers-deals__galery {}
+
+.offers-deals__residential,
+.offers-deals__commercial,
+.offers-deals__agriculture,
+.offers-deals__industrial {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.offers-deals__card {
+    position: relative;
+    width: 100%;
+    max-width: 370px;
+    aspect-ratio: 370 / 300;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+
+.ofers-deals__pic {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.offers-deals__options {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    width: 100%;
+    display: flex;
+    column-gap: 6px;
+}
+
+.offers-deals__option {
+    padding: 5px;
+    min-height: 26px;
+    border-radius: 5px;
+    border: 1px solid #FFF;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: #FFF;
+    font-family: Inter;
+    font-size: 12px;
+    line-height: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.offers-deals__option:first-child {
+    min-width: 75px;
+}
+
+.offers-deals__option:last-child {
+    min-width: 28px;
+}
+
+.offers-deals__commercial {}
+
+.offers-deals__agriculture {}
+
+.offers-deals__industrial {}
+
+@media (max-width: 767.98px) {
+    .deals__title-body {
+        padding-top: 100px;
+    }
+
+    .body-title {
+        flex-direction: column;
+    }
+
+    .body-title__text {
+        margin-bottom: 24px;
+    }
+
+    .deals__offers {
+        margin-top: 40px;
+    }
+
+    .offers-deals__residential,
+    .offers-deals__commercial,
+    .offers-deals__agriculture,
+    .offers-deals__industrial {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 424.98px) {
+    .offers-delas__menu {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
 /* #endregion */
