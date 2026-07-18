@@ -1,0 +1,192 @@
+/* #region reset styles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: "Manrope", sans-serif;
+    font-size: 16px;
+    color: #1A1A1A;
+    background-color: #FFFFFF;
+    line-height: 1.5;
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: inherit;
+    border: none;
+    background: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* #endregion */
+
+/* #region common styles */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow: clip;
+}
+
+.main {
+    flex: 1 1 auto;
+}
+
+[class*="__container"] {
+    max-width: 1170px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1200px) {
+    [class*="__container"] {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+
+/* #endregion */
+
+/* #region header */
+.header {
+    padding: 36px 0;
+}
+
+.header__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    color: #31353B;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.header__nav {}
+
+.header__list {
+    display: flex;
+    column-gap: 46px;
+}
+
+.header__item {
+    position: relative;
+}
+
+.header__item::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    transform: scaleX(0);
+    background-color: #000;
+    transition: .3s;
+}
+
+.header__item_active::before,
+.header__item:hover::before {
+    transform: scaleX(1);
+}
+
+.header__link {
+    color: #000;
+    font-family: "DM Sans";
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.header__nav {}
+
+.header__list {}
+
+.header__item {}
+
+.header__link {}
+
+.header__burger-icon {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    body._lock {
+        overflow: hidden;
+    }
+
+    .header__nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100%;
+        background-color: #fff;
+        padding: 100px 24px 30px 24px;
+        box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+        transition: right 0.4s ease;
+        z-index: 10;
+    }
+
+    .header__nav._open {
+        right: 0;
+    }
+
+    .header__list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .header__link {
+        font-size: 20px;
+    }
+
+    .header__burger-icon {
+        display: block;
+        position: relative;
+        z-index: 11;
+        cursor: pointer;
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+    }
+
+    .header__burger-icon._open {
+        content: url("../pics/header/icons/close.svg");
+    }
+}
+
+/* #endregion */
