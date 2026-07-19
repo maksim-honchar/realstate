@@ -138,7 +138,7 @@ button {
 
 .header__link {}
 
-.header__burger-icon {
+.header__menu-icon {
     display: none;
 }
 
@@ -160,7 +160,7 @@ button {
         z-index: 10;
     }
 
-    .header__nav._open {
+    .header__nav.header__nav_open {
         right: 0;
     }
 
@@ -174,7 +174,7 @@ button {
         font-size: 20px;
     }
 
-    .header__burger-icon {
+    .header__menu-icon {
         display: block;
         position: relative;
         z-index: 11;
@@ -184,7 +184,7 @@ button {
         cursor: pointer;
     }
 
-    .header__burger-icon._open {
+    .header__menu-icon.header__menu-icon_open {
         content: url("../pics/header/icons/close.svg");
     }
 }

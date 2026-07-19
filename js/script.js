@@ -1,5 +1,5 @@
 const menuItems = document.querySelectorAll(".header__item");
-const burgerBtn = document.querySelector(".header__burger-icon");
+const burgerBtn = document.querySelector(".header__menu-icon");
 const menuNav = document.querySelector(".header__nav");
 
 // swipper slider
@@ -24,15 +24,15 @@ menuItems.forEach(menuItem => {
 
         e.currentTarget.classList.add("header__item_active");
 
-        if (menuNav && menuNav.classList.contains("_open")) {
+        if (menuNav && menuNav.classList.contains("header__nav_open")) {
             toggleMenu();
         }
     });
 });
 
 const toggleMenu = () => {
-    burgerBtn.classList.toggle("_open");
-    menuNav.classList.toggle("_open");
+    burgerBtn.classList.toggle("header__menu-icon_open");
+    menuNav.classList.toggle("header__nav_open");
     document.body.classList.toggle("_lock");
 }
 
