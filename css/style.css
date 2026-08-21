@@ -158,6 +158,7 @@ button {
         box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
         transition: right 0.4s ease;
         z-index: 10;
+        background-color: #BDCCFF;
     }
 
     .header__nav.header__nav_open {
@@ -192,6 +193,10 @@ button {
 /* #endregion */
 
 /* #region hero-page */
+.page__hero {
+    margin-bottom: 223px;
+}
+
 .hero-page {}
 
 .hero-page__container {
@@ -236,7 +241,6 @@ button {
 
 .content-wrapper {
     width: 100%;
-    min-width: 290px;
     max-width: 499px;
     padding-top: 40px;
 }
@@ -389,6 +393,12 @@ button {
     }
 }
 
+@media (max-width: 768px) {
+    .page__hero {
+        margin-bottom: 100px;
+    }
+}
+
 @media (max-width: 425px) {
     .hero-page__container::before {
         display: none;
@@ -396,6 +406,150 @@ button {
 
     .content-wrapper__title {
         font-size: 38px;
+    }
+}
+
+@media (max-width: 374.98px) {
+    .content-form__input {
+        background: none;
+        padding-left: 4px;
+    }
+}
+
+/* #endregion */
+
+/* #region how it works */
+.page__how {}
+
+.how-works {}
+
+.how-works__container {
+    padding-bottom: 226px;
+}
+
+.how-works__title-block {
+    margin-bottom: 70px;
+}
+
+.block-title {
+    color: #000;
+    font-family: Manrope;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.37;
+}
+
+.block-title_center {
+    text-align: center;
+}
+
+.how-works__cards {
+    display: flex;
+    justify-content: space-between;
+    column-gap: 14px;
+    row-gap: 32px;
+    padding: 0 35px;
+    flex-wrap: wrap;
+}
+
+.how-works__card {}
+
+.card-how {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    /* background-color: #F90; */
+}
+
+.card-how:first-child,
+.card-how:last-child {
+    position: relative;
+}
+
+.card-how:first-child::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    right: -173px;
+    width: 210px;
+    height: 11px;
+    background-image: url("../pics/how/01-dekor.svg");
+}
+
+.card-how:last-child::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: -189px;
+    width: 210px;
+    height: 11px;
+    background-image: url("../pics/how/02-dekor.svg");
+}
+
+.card-how__icon {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    margin-bottom: 50px;
+}
+
+.card-how__icon_purple {
+    background-color: #9672FF;
+}
+
+.card-how__icon_turquoise {
+    background-color: #4DDFFD;
+}
+
+.card-how__icon_pink {
+    background-color: #F2B8EC;
+}
+
+.card-how__title {
+    color: #000;
+    text-align: center;
+    font-family: Manrope;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.36;
+    margin-bottom: 15px;
+}
+
+.card-how__text {
+    color: #333;
+    text-align: center;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.62;
+}
+
+@media (max-width: 1200px) {
+
+    .card-how:first-child::before,
+    .card-how:last-child::before {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .how-works__title-block {
+        margin-bottom: 32px;
+    }
+
+    .how-works__cards {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+
+    .how-works__container {
+        padding-bottom: 100px;
     }
 }
 
