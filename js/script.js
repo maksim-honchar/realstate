@@ -6,8 +6,8 @@ const menuNav = document.querySelector(".header__nav");
 const swiper = new Swiper('.swiper', {
     loop: true,
     navigation: {
-        nextEl: '.slider-arrow-next',
-        prevEl: '.slider-arrow-prev'
+        nextEl: '.slider-arrow__left',
+        prevEl: '.slider-arrow__right'
     }
 });
 
