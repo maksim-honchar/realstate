@@ -1,6 +1,8 @@
 const menuItems = document.querySelectorAll(".header__item");
 const burgerBtn = document.querySelector(".header__menu-icon");
 const menuNav = document.querySelector(".header__nav");
+const tabsButtons = document.querySelectorAll(".deals__tab");
+const cards = document.querySelectorAll(".card-wrapper");
 
 // swipper slider
 const swiper = new Swiper('.swiper', {
@@ -40,4 +42,34 @@ const toggleMenu = () => {
 if (burgerBtn && menuNav) {
     burgerBtn.addEventListener("click", toggleMenu);
 };
+
+
+// pics
+function filterCards(buttonCategory) {
+    cards.forEach(card => {
+        if (card.dataset.category === buttonCategory) {
+            card.classList.add("card-wrapper_active");
+        } else {
+            card.classList.remove("card-wrapper_active");
+        }
+    });
+}
+
+// tabs
+tabsButtons.forEach(button => {
+    button.addEventListener("click", (e) => {
+        e.preventDefault();
+        const currentActive = document.querySelector(".deals__tab_active");
+
+        if (currentActive) {
+            currentActive.classList.remove("deals__tab_active");
+        }
+
+        e.currentTarget.classList.add("deals__tab_active");
+
+        const btnDataset = button.dataset.tab;
+        filterCards(btnDataset);
+    });
+});
+
 

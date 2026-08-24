@@ -459,8 +459,6 @@ button {
     display: flex;
     flex-direction: column;
     align-items: center;
-
-    /* background-color: #F90; */
 }
 
 .card-how:first-child,
@@ -550,6 +548,166 @@ button {
 
     .how-works__container {
         padding-bottom: 100px;
+    }
+}
+
+/* #endregion */
+
+/* #region Best Real Estate Deals */
+.page__deal {}
+
+.deal-page {}
+
+.deal-page__container {}
+
+.container-deal {
+    padding-bottom: 243px;
+}
+
+.container-deal__top-block {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.container-deal__left-side {
+    max-width: 470px;
+}
+
+.container-deal__title-block {
+    margin-bottom: 15px;
+}
+
+.container-deal__subtitle {
+    color: #000;
+    font-family: Manrope;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.container-deal__btn {
+    min-width: 200px;
+    min-height: 65px;
+    background-color: #F85A47;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    color: #FFF;
+    font-family: Manrope;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.container-deal__bottom-block {}
+
+.tabs-deals {}
+
+.deals__tabs {
+    display: flex;
+    column-gap: 54px;
+    row-gap: 32px;
+    flex-wrap: wrap;
+    margin-bottom: 57px;
+}
+
+.deals__tab {
+    color: #000;
+    font-family: Manrope;
+    font-size: 19px;
+    line-height: 1.37;
+    position: relative;
+}
+
+.deals__tab_active,
+.deals__tab:hover {
+    color: #F85A47;
+}
+
+.deals__tab::before {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    transform: scaleX(0);
+    background-color: #F85A47;
+    transition: .3s;
+}
+
+.deals__tab_active::before,
+.deals__tab:hover::before {
+    transform: scaleX(1);
+}
+
+.deals__items {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card-wrapper {
+    display: none;
+    border-radius: 5px;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-wrapper img {
+    width: 100%;
+    max-width: 370px;
+    aspect-ratio: 370 / 300;
+    object-fit: cover;
+    object-position: center;
+}
+
+.pics-bages {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    display: flex;
+    gap: 6px;
+}
+
+.featured-bage {
+    min-width: 28px;
+    min-height: 26px;
+    border-radius: 5px;
+    border: 1px solid #FFF;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 5px;
+    color: #FFF;
+    font-size: 12px;
+}
+
+.card-wrapper_active {
+    display: block;
+    animation: fadeIn .4s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .container-deal__top-block {
+        flex-direction: column;
+    }
+
+    .deals__items {
+       justify-content: center;
     }
 }
 
