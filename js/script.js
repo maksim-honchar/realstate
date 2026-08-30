@@ -1,4 +1,4 @@
-const menuItems = document.querySelectorAll(".header__item");
+const navLinks = document.querySelectorAll("a[href^='#']");
 const burgerBtn = document.querySelector(".header__menu-icon");
 const menuNav = document.querySelector(".header__nav");
 const tabsButtons = document.querySelectorAll(".deals__tab");
@@ -15,22 +15,25 @@ const swiper = new Swiper('.swiper', {
 
 
 // active menu item
-menuItems.forEach(menuItem => {
-    menuItem.addEventListener("click", (e) => {
-        e.preventDefault();
-        const currentActive = document.querySelector(".header__item_active");
+function setActiveNavLink(currentHref) {
+    navLinks.forEach(link => {
+        const parentLi = link.closest('li');
+        const isActive = link.getAttribute('href') === currentHref;
 
-        if (currentActive) {
-            currentActive.classList.remove("header__item_active");
-        }
+        parentLi?.classList.toggle('_active', isActive);
+    })
 
-        e.currentTarget.classList.add("header__item_active");
+    if (menuNav && menuNav.classList.contains("header__nav_open")) {
+        toggleMenu();
+    }
+}
 
-        if (menuNav && menuNav.classList.contains("header__nav_open")) {
-            toggleMenu();
-        }
-    });
-});
+navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        const href = link.getAttribute('href');
+        setActiveNavLink(href);
+    })
+})
 
 const toggleMenu = () => {
     burgerBtn.classList.toggle("header__menu-icon_open");
