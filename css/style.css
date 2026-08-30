@@ -56,7 +56,6 @@ button {
     flex-direction: column;
     min-height: 100vh;
     overflow: clip;
-
     overflow: hidden;
 }
 
@@ -71,7 +70,6 @@ button {
     align-items: center;
     border-radius: 5px;
     color: #FFF;
-    font-family: Manrope;
     font-size: 17px;
     font-weight: 500;
     line-height: 1.35;
@@ -80,7 +78,6 @@ button {
 
 .block-title {
     color: #000;
-    font-family: Manrope;
     font-size: 40px;
     font-weight: 600;
     line-height: 1.37;
@@ -283,7 +280,6 @@ button {
 
 .content-wrapper__title {
     color: #000;
-    font-family: Manrope;
     font-size: 54px;
     font-weight: 800;
     line-height: 1.35;
@@ -292,7 +288,6 @@ button {
 
 .content-wrapper__text {
     color: #31353B;
-    font-family: Manrope;
     font-size: 17px;
     font-weight: 400;
     line-height: normal;
@@ -355,7 +350,6 @@ button {
 
 .brands__title {
     color: #31353B;
-    font-family: Manrope;
     font-size: 17px;
     line-height: 1.35;
     letter-spacing: 0.17px;
@@ -519,7 +513,6 @@ button {
 .card-how__title {
     color: #000;
     text-align: center;
-    font-family: Manrope;
     font-size: 22px;
     font-weight: 600;
     line-height: 1.36;
@@ -590,7 +583,6 @@ button {
 
 .container-deal__subtitle {
     color: #000;
-    font-family: Manrope;
     font-size: 16px;
     line-height: 1.5;
 }
@@ -614,7 +606,6 @@ button {
 
 .deals__tab {
     color: #000;
-    font-family: Manrope;
     font-size: 19px;
     line-height: 1.37;
     position: relative;
@@ -769,7 +760,6 @@ button {
 
 .right-listing__title {
     color: #000;
-    font-family: Manrope;
     font-size: 31px;
     font-weight: 600;
     line-height: normal;
@@ -779,7 +769,6 @@ button {
 .right-listing__subtitle {
     max-width: 344px;
     color: #545A58;
-    font-family: Manrope;
     font-size: 16px;
     line-height: 1.5;
     margin-bottom: 42px;
@@ -804,7 +793,6 @@ button {
 .column-list__block {}
 
 .column-list__block p {
-    font-family: Manrope;
     font-size: 17px;
     line-height: 1.35;
 }
@@ -906,7 +894,6 @@ button {
 .item-testimony__text {
     max-width: 270px;
     color: #333;
-    font-family: Manrope;
     font-size: 16px;
     line-height: 1.75;
     margin-bottom: 53px;
@@ -933,7 +920,6 @@ button {
 
 .user-testimony__name {
     color: #333;
-    font-family: Manrope;
     font-size: 16px;
     font-weight: 700;
     line-height: 1.37;
@@ -941,7 +927,6 @@ button {
 
 .user-testimony__location {
     color: #666;
-    font-family: Manrope;
     font-size: 14px;
     line-height: 1.35;
 }
@@ -1007,7 +992,6 @@ button {
 .newsletter__title-block {
     margin-bottom: 11px;
     color: #31353B;
-    font-family: Manrope;
     font-size: 45px;
     font-weight: 700;
     line-height: 144.2%;
@@ -1016,7 +1000,6 @@ button {
 
 .newsletter__subtitle {
     color: #31353B;
-    font-family: Manrope;
     font-size: 23px;
     font-weight: 700;
     line-height: 144.2%;
@@ -1046,7 +1029,6 @@ button {
     border: none;
     outline: none;
     color: #31353B;
-    font-family: Manrope;
     font-size: 20px;
     font-weight: 700;
     line-height: 144.2%;
@@ -1055,7 +1037,6 @@ button {
 
 .form-news__input::placeholder {
     color: #31353B;
-    font-family: Manrope;
     font-size: 17px;
     font-weight: 500;
     line-height: 144.2%;
@@ -1115,7 +1096,6 @@ button {
 
 .footer__logo {
     color: #31353B;
-    font-family: Manrope;
     font-size: 23px;
     font-weight: 800;
     line-height: normal;
